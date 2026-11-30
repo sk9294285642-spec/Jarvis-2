@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06101c"><meta name="description" content="JARVIS personal assistant PWA prototype">
+<title>JARVIS AI — v2</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head><body><main class="app">
+<header class="topbar"><div class="brand"><span class="brand-mark">J</span><div><strong>J.A.R.V.I.S.</strong><small>PERSONAL ASSISTANT · V2</small></div></div><span class="status"><i></i><span id="stateLabel">SYSTEM READY</span></span></header>
+<section class="hero"><div class="orb-wrap" aria-label="Animated assistant core"><div class="ring ring-1"></div><div class="ring ring-2"></div><div class="ring ring-3"></div><div class="core"><span>J</span></div><div class="orbit-dot"></div></div><p class="eyebrow">YOUR PERSONAL ASSISTANT</p><h1>At your service.</h1><p class="sub">Voice-enabled · Quick commands · Conversational demo</p></section>
+<div class="quick"><button data-prompt="What time is it?">Time</button><button data-prompt="What's today's date?">Date</button><button data-prompt="Help">Help</button><button data-prompt="Tell me a fun fact">Fun fact</button></div>
+<section class="chat" id="chat" aria-live="polite"><div class="message assistant"><span class="avatar">J</span><div class="bubble">Greetings. JARVIS v2 is online. Try a quick command, or type a message. This prototype can handle a few offline commands.</div></div></section>
+<section class="controls"><div class="settings"><label for="language">Voice language</label><select id="language"><option value="en-IN">English (India)</option><option value="ta-IN">Tamil (India)</option></select><label class="voice-toggle"><input id="voiceEnabled" type="checkbox" checked> Voice replies</label></div>
+<button class="mic" id="micBtn" aria-label="Speak to assistant"><span class="mic-icon">🎙</span><span id="micLabel">Tap to speak</span></button>
+<form id="chatForm" class="composer"><input id="textInput" type="text" autocomplete="off" placeholder="Message JARVIS…" aria-label="Message JARVIS"><button class="send" type="submit" aria-label="Send message">➤</button></form>
+<button class="install" id="installBtn" hidden>＋ Install JARVIS app</button><p class="hint">For voice input, allow microphone access and use Chrome. This is an offline demo brain—not connected to a live AI service yet.</p></section>
+<footer>JARVIS AI <span>•</span> PROTOTYPE V2</footer></main><script src="app.js"></script></body></html>
